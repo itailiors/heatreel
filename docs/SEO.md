@@ -7,14 +7,23 @@ Maintained by the shared SEO expert (`claude-projects/SEO`, run `/seo-audit Heat
 - **Audience:** people who watch long YouTube videos (podcasts, streams, lectures, matches) and want the best parts
 - **Competitors (3):** not researched yet (to do)
 - **Primary keyword:** YouTube most replayed (to confirm)  **Secondary:** YouTube highlights, skip to best part of video
-- **Last audit:** 2026-11-25  **Next optimize:** 2027-02-03
+- **Last audit:** 2026-12-22  **Next optimize:** 2027-02-03
 
-## Current listing (quoted 2026-11-25)
+## Current listing (quoted 2026-12-22, still the old text until a new version is published)
 - Title: HeatReel
 - Short summary: Play the "Most Replayed" moments of a YouTube video as a highlight reel.
 - Description: "HeatReel automatically finds and plays the most replayed moments of any YouTube video using intelligent heatmap analysis." plus a line on keyboard shortcuts and a native mini-player.
-- Category: Tools. 1 rating (5.0), 6 users, v1.0.0, updated 2026-11-17.
-- GitHub repo: no description, no topics, no homepage.
+- Category: Tools. 1 rating (5.0), 10 users, v1.0.0, updated 2026-11-17.
+- GitHub repo: description, 7 topics and homepage (store link) are set.
+
+## Done (2026-12-22)
+- `wxt.config.ts`: name is now "HeatReel: Most Replayed Highlights for YouTube™" (47 of 75) and the summary leads with the benefit (122 of 132). They reach the store only with the next upload.
+- Full description, screenshot order with captions, support and privacy URLs written in `docs/store-listing.md`, ready to paste (covers fixes 1, 2, 3 and 5 below).
+- Seen in the store's "Related" list: swiftube, "Jump to most replayed segments and view key comments over YouTube videos". Closest competitor found so far.
+
+## Waiting for Itai
+1. Bump the version, `npm run zip`, upload, and paste from `docs/store-listing.md`.
+2. Retake or shoot screenshots 1, 4 and 5.
 
 ## Done (2026-11-25)
 - GitHub repo description, homepage (store link) and topics set. README now links to the Chrome Web Store and the hub product page.
@@ -37,3 +46,4 @@ Maintained by the shared SEO expert (`claude-projects/SEO`, run `/seo-audit Heat
 | Month | Impressions | Clicks | Installs | Rating |
 |---|---|---|---|---|
 | 2026-11 | n/a | n/a | 6 users | 5.0 (1) |
+| 2026-12 | n/a | n/a | 10 users | 5.0 (1) |
